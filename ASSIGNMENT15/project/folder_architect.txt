@@ -1,0 +1,44 @@
+1. index.html (Main Entry File)
+This is the starting point of the website
+It defines the structure (headings, buttons, layout)
+It connects other files:
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+
+When you open the website, this file loads first
+
+2. style.css (Design Layer)
+Controls the look and feel
+Used for:
+Colors 
+Layout 
+Fonts 
+
+Keeps design separate from content (good practice)
+
+3. script.js (Logic Layer)
+Adds functionality and interactivity
+Examples:
+Button click actions
+Form validation
+Dynamic content
+
+Makes website interactive
+
+4. images/ Folder
+Stores all image files
+Example:
+images/
+   logo.png
+   product.jpg
+
+Helps keep project clean and organized
+
+5. assets/ Folder
+Stores extra reusable resources
+Examples:
+assets/
+   fonts/
+   icons/
+   videos/
+

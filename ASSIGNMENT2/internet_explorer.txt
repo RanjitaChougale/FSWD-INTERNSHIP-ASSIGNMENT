@@ -1,0 +1,55 @@
+What is Client–Server Architecture?
+
+Client–Server architecture is a system where:
+
+Client → The device or browser that requests information
+Server → The computer that provides the requested data
+Internet → The network connecting them
+
+Example:
+When you open Google Chrome and visit Google Search, 
+your browser (client) sends a request to Google's server, 
+and the server sends back the webpage.
+
+What Happens When You Open a Website?
+
+Example: typing www.google.com
+
+Step 1 – User enters URL
+
+You type a website address in the browser.
+
+Example:
+
+www.google.com
+Step 2 – DNS Lookup
+
+The browser asks the DNS server to find the IP address of the website.
+
+Example:
+
+www.google.com → 142.250.xx.xx
+Step 3 – Request Sent to Server
+
+The browser sends an HTTP request to the web server asking for the webpage.
+
+Step 4 – Server Processes Request
+
+The server processes the request and prepares the webpage files.
+
+These files include:
+
+HTML
+CSS
+JavaScript
+Images
+Step 5 – Server Sends Response
+
+The server sends the webpage back to the browser.
+
+This is called HTTP Response.
+
+Step 6 – Browser Displays Website
+
+The browser reads the HTML, CSS, and JavaScript and shows the webpage on the screen.
+

@@ -1,0 +1,56 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:60px;
+background:linear-gradient(to right,#4facfe,#00f2fe);
+color:white;
+}
+
+.hero-text{
+max-width:500px;
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+.hero button{
+padding:12px 20px;
+border:none;
+background:white;
+color:#333;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.hero img{
+width:350px;
+}
+
+/* Responsive Design */
+
+@media (max-width:768px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero img{
+width:250px;
+margin-top:20px;
+}
+}

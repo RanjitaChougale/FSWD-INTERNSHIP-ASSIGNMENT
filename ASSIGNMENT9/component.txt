@@ -1,0 +1,52 @@
+Amazon Website Components
+1. Navbar (Header)
+Logo
+Search bar
+Location
+Login
+Cart
+
+2. Banner / Hero Section
+Big offers
+Sliding images
+
+3. Category Section
+Electronics
+Fashion
+Home items
+
+4. Product List
+Group of products
+
+5. Product Card (Reusable Component)
+
+Each product contains:
+
+Image
+Title
+Price
+Rating
+Add to Cart button
+
+6. Sidebar / Filters
+Price filter
+Category filter
+Brand filter
+
+7. Footer
+Links
+About info
+Help section
+
+
+
+App
+ ├── Navbar
+ ├── Banner
+ ├── CategorySection
+ ├── ProductList
+ │     ├── ProductCard
+ │     ├── ProductCard
+ │     ├── ProductCard
+ ├── Sidebar (Filters)
+ └── Footer
